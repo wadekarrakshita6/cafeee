@@ -1,0 +1,6 @@
+{
+  "name": "MarketMate AI",
+  "description": "AI-powered digital marketing workspace for small businesses, local shops, cafes, restaurants, and home-based entrepreneurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
